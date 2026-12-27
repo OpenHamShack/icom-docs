@@ -341,3 +341,8 @@ has not been metered.
 radio (E1.50, 2 Dec 2026: power/standby, USB CI-V, slot updates, Ethernet and DMAC behaviour, a
 front-key mirror) carry **confirmed (radio)**. Everything else awaits a radio; the test plan is
 [common/tools/real-radio-tests.md](common/tools/real-radio-tests.md).
+
+## Related projects
+
+- **[icom-emu](https://github.com/OpenHamShack/icom-emu)** — the QEMU-based emulator and homebrew SDK developed alongside these notes.
+- **[OpenHamShack hypervisor](https://github.com/OpenHamShack/hypervisor)** — a separate, source-only clean-room emulator for the same radios.
