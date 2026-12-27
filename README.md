@@ -345,4 +345,4 @@ front-key mirror) carry **confirmed (radio)**. Everything else awaits a radio; t
 ## Related projects
 
 - **[icom-emu](https://github.com/OpenHamShack/icom-emu)** — the QEMU-based emulator and homebrew SDK developed alongside these notes.
-- **[OpenHamShack hypervisor](https://github.com/OpenHamShack/hypervisor)** — a separate, source-only clean-room emulator for the same radios.
+- **[OpenHamShack hypervisor](https://github.com/OpenHamShack/hypervisor)** — a separate emulator for the same radios, written from scratch in Rust (source only).
